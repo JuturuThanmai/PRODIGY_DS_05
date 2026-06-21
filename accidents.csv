@@ -1,0 +1,16 @@
+Weather_Condition,Time_of_Day,Road_Condition
+Clear,Day,Dry
+Rain,Night,Wet
+Fog,Morning,Wet
+Clear,Evening,Dry
+Rain,Night,Wet
+Cloudy,Day,Dry
+Clear,Morning,Dry
+Fog,Night,Wet
+Rain,Evening,Wet
+Cloudy,Day,Dry
+Clear,Night,Dry
+Rain,Morning,Wet
+Fog,Evening,Wet
+Clear,Day,Dry
+Cloudy,Night,Dry
